@@ -1,4 +1,4 @@
-# Ex08 Event Registration Web Application
+# Ex09 Event Registration Web Application
 ## Date:03/12/2026
 
 ## AIM:
